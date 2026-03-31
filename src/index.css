@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* 🔥 ADD THIS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 IMPORTANT GLOBAL FIX (MAIN ISSUE SOLVER) */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #EDE6DD;
+}
+
+/* 🔥 ADD THIS */
+*{
+  font-family: "Outfit", sans-serif;
+  box-sizing: border-box;
+}
+
+/* 🔥 UPDATED BODY */
+body {
+  background-color: #EDE6DD;
+  margin: 0;
+}
+
+/* KEEP YOUR THEME */
+@theme {
+  --color-primary: #100001;
+  --color-primary-dull: #87CEEB;
+}
+
+/* SCROLLBAR */
+.no-scrollbar::-webkit-scrollbar{
+  display: none;
+}
+
+/* PAGE CONTAINER */
+.page-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* CARD STYLE */
+.glass-card {
+  background: #F4EFE9;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+}
+
+/* PRIMARY BUTTON */
+.button-primary {
+  background-color: #C47A4A;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.button-primary:hover {
+  background-color: #a9653c;
+}
+
+/* SECONDARY BUTTON */
+.button-secondary {
+  background-color: #E5E7EB;
+  color: #1F2A24;
+  padding: 12px 22px;
+  border-radius: 999px;
+  transition: 0.3s;
+}
+
+.button-secondary:hover {
+  background-color: #d1d5db;
+}
+
+/* ===================================================== */
+/* 🔥🔥🔥 ADD THIS SECTION AT THE BOTTOM (FIX) 🔥🔥🔥 */
+/* ===================================================== */
+
+/* Fix spacing between sections */
+.section-spacing > * + * {
+  margin-top: 48px;
+}
+
+/* Fix spacing for tag pills */
+.tag-row {
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Fix spacing before green featured section */
+.featured-section {
+  margin-top: 40px;
+}
+
+/* Responsive improvement */
+@media (min-width: 768px) {
+  .section-spacing > * + * {
+    margin-top: 64px;
+  }
+}
